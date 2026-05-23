@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<estudantes>
+    <estudante>
+        <nome>ernesto</nome>
+        <disponibilidade>10.0</disponibilidade>
+        <objetivo>Preparar exames</objetivo>
+        <energia>média</energia>
+    </estudante>
+    <estudante>
+        <nome>diogo</nome>
+        <disponibilidade>25.0</disponibilidade>
+        <objetivo>Preparar exames</objetivo>
+        <energia>média</energia>
+    </estudante>
+    <estudante>
+        <nome>david</nome>
+        <disponibilidade>25.0</disponibilidade>
+        <objetivo>Preparar exames</objetivo>
+        <energia>média</energia>
+    </estudante>
+    <estudante>
+        <nome>diogo123</nome>
+        <disponibilidade>25.0</disponibilidade>
+        <objetivo>Preparar exames</objetivo>
+        <energia>média</energia>
+    </estudante>
+    <estudante>
+        <nome>ruben</nome>
+        <disponibilidade>25.0</disponibilidade>
+        <objetivo>Preparar exames</objetivo>
+        <energia>média</energia>
+    </estudante>
+    <estudante>
+        <nome>Beatriz</nome>
+        <disponibilidade>12.0</disponibilidade>
+        <objetivo>estudar português</objetivo>
+        <energia>média</energia>
+    </estudante>
+</estudantes>
